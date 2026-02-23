@@ -1,0 +1,71 @@
+# =========================
+# Maven build output
+# =========================
+/target/
+target/
+
+# Maven wrapper (if used)
+.mvn/wrapper/maven-wrapper.jar
+
+# =========================
+# Javadoc
+# =========================
+reports/
+
+# =========================
+# NetBeans specific files
+# =========================
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# Optional: ignore NetBeans generated files but keep shared config
+# (do NOT ignore entire nbproject folder in Maven projects)
+nbproject/private/
+
+# =========================
+# IDE (just in case project is opened elsewhere)
+# =========================
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# =========================
+# Compiled files
+# =========================
+*.class
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Temporary files
+# =========================
+*.swp
+*.tmp
+*.bak
+*.orig
+
+# =========================
+# Test reports
+# =========================
+/surefire-reports/
+/failsafe-reports/
+
+# =========================
+# Environment files
+# =========================
+.env
+.env.*

@@ -1,5 +1,12 @@
 # Car Service Calendar – Java Desktop Application
 
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)](https://www.java.com/) 
+[![Swing](https://img.shields.io/badge/Java%20Swing-6DB33F?style=for-the-badge&logo=java&logoColor=white)](https://docs.oracle.com/javase/8/docs/technotes/guides/swing/) 
+[![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white)](https://junit.org/junit5/) 
+[![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)](https://maven.apache.org/) 
+[![MVC](https://img.shields.io/badge/MVC-00BFFF?style=for-the-badge&logo=softwarearchitecture&logoColor=white)](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) 
+[![Streams](https://img.shields.io/badge/Streams_API-4B0082?style=for-the-badge&logo=java&logoColor=white)](https://docs.oracle.com/javase/8/docs/api/java/util/stream/package-summary.html)
+
 ## Overview
 
 Car Service Calendar is a Java desktop application designed to manage customers, their vehicles, and service appointments in a structured and user-friendly way.
